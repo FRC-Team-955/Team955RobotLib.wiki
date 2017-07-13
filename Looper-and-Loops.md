@@ -10,20 +10,20 @@ You want to create a loop object within the class that you want to loop code for
  */
 private final Loop loop = new Loop() {
 
-	@Override
-	public void onStart() {
-		
-	}
+    @Override
+    public void onStart() {
+        
+    }
 
-	@Override
-	public void onLoop() {
-		
-	}
+    @Override
+    public void onLoop() {
+        
+    }
 
-	@Override
-	public void onStop() {
-		
-	}
+    @Override
+    public void onStop() {
+        
+    }
 };
 
 /**
@@ -31,7 +31,7 @@ private final Loop loop = new Loop() {
  * @return main control loop
  */
 public static Loop getLoop () {
-	return loop;
+    return loop;
 }
 ```
 
@@ -52,7 +52,7 @@ This creates a new Looper from your LoopConfig, but it isn't running and doesn't
  */
 @Override
 public void robotInit() {
-	looper.register(drive.getLoop());
+    looper.register(drive.getLoop());
 }
 ```
 
@@ -61,13 +61,13 @@ You want to register all Loops that you want to run to their Looper in the robot
 ```Java
 @Override
 public void teleopInit() {
-	try {
-		// Start subsystem loop
-		looper.start();
-		
-	} catch (Exception e) {
-		System.out.println(e.getMessage());
-	}
+    try {
+        // Start subsystem loop
+        looper.start();
+        
+    } catch (Exception e) {
+        System.out.println(e.getMessage());
+    }
 }
 ```
 
@@ -76,6 +76,16 @@ Make sure that you start the looper inside a try catch block as they can throw e
 ```Java
 @Override
 public void disabledInit() {
-	looper.stop();
+    looper.stop();
 }
 ```
+
+
+
+
+
+
+
+
+
+
