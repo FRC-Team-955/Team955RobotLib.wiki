@@ -1,5 +1,3 @@
-# Introduction
-
 An Averaging Filter helps to remove noise from a signal. Due to a variety of factors, sensors usually return some value which is the sum both of the actual measurement, plus some randomness. This filter helps to remove most of that randomness.
 
 It removes it by taking the average of the last couple samples of the signal. The theory here is the randomness averages out to zero, and the signal averages out to something non-zero (especially over a relatively short period of time - say, 1 second). Since the sum of two averages is the same as the average of the sums, we conclude that the averaging filter removes mean-zero noise (or more officially, "Gaussian distributed noise" or "White noise").
