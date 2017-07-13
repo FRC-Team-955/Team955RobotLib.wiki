@@ -43,7 +43,7 @@ It is recommended that you use multiple loopers, and split up loops between them
 Looper looper = new Looper(new LoopConfig());
 ```
 
-This creates a new Looper from your LoopConfig, but it isn't running and doesn't have any loops associated with it to run.
+This creates a new Looper from your LoopConfig, but it isn't running and doesn't have any loops associated with it to run. This is where the getLoop() method comes in.
 
 ```Java
 /**
@@ -56,7 +56,7 @@ public void robotInit() {
 }
 ```
 
-You want to register all Loops that you want to run to their Looper in the robotInit() method. These Loops will be tied to their Looper for the duration that the robot is powered on, even when it is enabled and disabled. Now you need to start the loops
+You want to register all Loops that you want to run to their Looper in the robotInit() method. These Loops will be tied to their Looper for the duration that the robot is powered on, even when it is enabled and disabled. Now you need to start the loops.
 
 ```Java
 @Override
