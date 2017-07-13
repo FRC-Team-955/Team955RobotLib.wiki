@@ -1,6 +1,6 @@
 - Create a new directory to be the "top level" of your IntelliJ project. I call mine `~/team955/robot`
 - Check out this repo into that directory:
-```
+```bash
 ~ $ cd ~/team955/robot/
 ~/team955/robot $ git clone https://github.com/FRC-Team-955/Team955RobotLib.git
 ~/team955/robot $ ls
