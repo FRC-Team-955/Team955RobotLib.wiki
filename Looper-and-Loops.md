@@ -2,7 +2,7 @@ We use the Looper class to run all of our loops in a separate thread at a rate t
 
 # Setting up a Loop 
 
-You want to create a loop object within the class that you want to loop code for. Some of the main classes already have this implemented, such as Drive and CsvLogger. If you want to implement loops on your own classes, you can and it is very simple. Just create a new Loop object and initialize it. Because Loop is an interface, you are going to have to implement its three methods - onStart(), onLoop(), and onStop(). onStart() is run once when the loop is started by the looper, onLoop() is run periodically, and onStop() is run when the looper stops the loop. You should also implement a getLoop() method so that you can get the loop when adding it to the looper.
+You want to create a loop object within the class that you want to loop code for. Some of the main classes already have this implemented, such as Drive and CsvLogger. Implementing loops on your own classes is very simple. Just create a new Loop object and initialize it. Because Loop is an interface, you are going to have to implement its three methods - onStart(), onLoop(), and onStop(). onStart() is run once when the loop is started by the looper, onLoop() is run periodically, and onStop() is run when the looper stops the loop. You should also implement a getLoop() method so that you can get the loop when adding it to the looper.
 
 ```Java
 /**
