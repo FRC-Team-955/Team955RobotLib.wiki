@@ -27,3 +27,4 @@ Run the tool and follow the instructions to download java and install to the rob
 # Additional Links
 - [Flashing the roboRIO](https://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio)
 - [Installing Java for the roboRIO](https://wpilib.screenstepslive.com/s/4485/m/13503/l/599747-installing-java-8-on-the-roborio-using-the-frc-roborio-java-installer-java-only)
+- [FRC 2168 roboRIO beta testing](http://khengineering.github.io/RoboRio/faq/java/)
