@@ -1,4 +1,3 @@
-# How to Write code in IntelliJ
 - Create a new directory to be the "top level" of your IntelliJ project. I call mine `~/team955/robot`
 - Check out this repo into that directory:
 ```
