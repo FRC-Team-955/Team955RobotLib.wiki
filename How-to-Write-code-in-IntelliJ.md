@@ -7,7 +7,7 @@
 Team955RobotLib
 ```
 - In IntelliJ, create a new empty project (not a java project, just an empty project) at your "top level". This Should create a `.idea` folder if you did it in the right spot
-```
+```bash
 # after making the project:
 ~/team955/robot $ ls -a
 .  ..  .idea  Team955RobotLib
