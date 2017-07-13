@@ -13,7 +13,7 @@ _Control_ refers to applying input (e.g., sensor readings) to cause a certain sy
 
 The general equation for proportional control is
 
-    p_out = k_err*k_p
+    p_out = k_err * k_p
 
 where p_out is the output, k_err = (Target value - Current value), and k_p is the p constant.
 
