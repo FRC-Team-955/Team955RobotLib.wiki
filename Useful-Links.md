@@ -1,1 +1,3 @@
 - **[2168 roboRIO beta testing](http://khengineering.github.io/RoboRio/faq/roborio/)** - Contains information about both the roboRIO and other electrical components
+- **[Flashing the roboRIO](https://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio)** - More information on flashing the roboRIO
+- **[Installing Java for the roboRIO](https://wpilib.screenstepslive.com/s/4485/m/13503/l/599747-installing-java-8-on-the-roborio-using-the-frc-roborio-java-installer-java-only)** - More information on installing the JRE on the roboRIO
