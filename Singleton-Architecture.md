@@ -4,10 +4,26 @@ This is often the case in FRC software (for example, we have only one shooter, a
 
 In Java, the singleton idiom has three main components:
 
-Each singleton class contains a single object of the same type as the class
-Each singleton class must make its constructor private
-Each singleton class must implement a static "getInstance()" method
-This method instantiates the object in if it does not yet exist, and returns a reference to it.
+1. Each singleton class contains a single object of the same type as the class
+2. Each singleton class must make its constructor private
+3. Each singleton class must implement a static "getInstance()"
+
+Implementation is also very easy. Just add this snippet to any class.
+
+```Java
+// Singleton
+private static Drive instance;
+
+public static Drive getInstance() {
+    if(instance == null)
+        instance = new DriveTrain();
+    return instance ;
+}
+```
+
 In software, to access data associated with the class, the Class.getInstance() method is used. Then, using the returned reference, the class's methods can be called.
 
+```Java
 Class.getInstance().update()
+```
+
