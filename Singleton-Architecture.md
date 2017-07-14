@@ -6,7 +6,7 @@ In Java, the singleton idiom has three main components:
 
 1. Each singleton class contains a single object of the same type as the class
 2. Each singleton class must make its constructor private
-3. Each singleton class must implement a static "getInstance()"
+3. Each singleton class must implement a static `getInstance()`
 
 Implementation is also very easy. Just add this snippet to any class.
 
