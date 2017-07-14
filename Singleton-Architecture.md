@@ -25,6 +25,6 @@ public static Drive getInstance() {
 In software, to access data associated with the class, the Class.getInstance() method is used. Then, using the returned reference, the class's methods can be called.
 
 ```Java
-Class.getInstance().update()
+Drive.getInstance().update()
 ```
 
