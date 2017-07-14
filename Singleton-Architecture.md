@@ -16,7 +16,7 @@ private static Drive instance;
 
 public static Drive getInstance() {
     if(instance == null)
-        instance = new DriveTrain();
+        instance = new Drive();
 
     return instance;
 }
