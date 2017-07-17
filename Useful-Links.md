@@ -2,6 +2,7 @@
 - **[Flashing the roboRIO](https://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio)** - More information on flashing the roboRIO
 - **[Installing Java for the roboRIO](https://wpilib.screenstepslive.com/s/4485/m/13503/l/599747-installing-java-8-on-the-roborio-using-the-frc-roborio-java-installer-java-only)** - More information on installing the JRE on the roboRIO
 - **[FRC Radio Configuration Utility](https://usfirst.collab.net/sf/frs/do/listReleases/projects.wpilib/frs.frc_radio_configuration_utility)** - Utility for configuring the radio for home use
+- **[Configuring Your Radio for Home Use](https://wpilib.screenstepslive.com/s/4485/m/13503/l/144986-programming-your-radio-for-home-use)** - Instructions for configuring your radio for use at home
 - **[Talon SRX information and firmware](http://www.ctr-electronics.com/talon-srx.html#product_tabs_technical_resources)** - Contains manuals for the Talon SRX and firmware files for flashing
 - **[Team 971 Team Documents](http://frc971.org/content/team-documents)** - Contains documents pertaining to technical aspects of the robot, such as controls systems, CAD files, and code for all of their past robots
 - **[Team 971 2017 Controls Document](http://frc971.org/files/2017-ControlsDocumentation-971.pdf)** - Document that outlines team 971's controls system
