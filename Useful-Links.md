@@ -8,3 +8,4 @@
 - **[Team 971 2017 Controls Document](http://frc971.org/files/2017-ControlsDocumentation-971.pdf)** - Document that outlines team 971's controls system
 - **[PID Explanation and Simulations](http://blog.wesleyac.com/posts/intro-to-control-part-one-pid)** - Article explaining what each part of PID does and provides simulations to help with understanding what changing each constant does
 - **[More PID Tuning Explanations and Simulations](http://blog.wesleyac.com/posts/intro-to-control-part-two-pid-tuning)** - More simulations provided by a 1678 alum, and describes how they tuned their 2015 elevator
+- **[1678 Citrus Circuits Control Theory](http://blog.wesleyac.com/posts/intro-to-control-part-zero-whats-this)** - Series of blog posts detailing control theory by a 1678 alum
