@@ -6,3 +6,4 @@
 - **[Talon SRX information and firmware](http://www.ctr-electronics.com/talon-srx.html#product_tabs_technical_resources)** - Contains manuals for the Talon SRX and firmware files for flashing
 - **[Team 971 Team Documents](http://frc971.org/content/team-documents)** - Contains documents pertaining to technical aspects of the robot, such as controls systems, CAD files, and code for all of their past robots
 - **[Team 971 2017 Controls Document](http://frc971.org/files/2017-ControlsDocumentation-971.pdf)** - Document that outlines team 971's controls system
+- **[PID Explanation and Simulations](http://blog.wesleyac.com/posts/intro-to-control-part-one-pid)** - Article explaining what each part of PID does and provides simulations to help with understanding what changing each constant does
