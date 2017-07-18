@@ -7,6 +7,8 @@ A **Proportional-Integral-Derivative-Feed Forward controller** is a closed loop 
 
 The sum of these calculations is then added to the last output of the PID loop.
 
+A really good article explaining PID with some helpful simulations for learning about tuning and what each section does can be found [here](http://blog.wesleyac.com/posts/intro-to-control-part-one-pid).
+
 ## Theory
 
 _Control_ refers to applying input (e.g., sensor readings) to cause a certain system to conform to desired values (e.g, having an "arm" move to some position). Open loop control does not use feedback, meaning it does not continuously update its input. Closed loop control continuously measures the system variables and corrects the output based on this feedback. Closed loop control adjusts to a dynamic environment where everything is not known exactly. PID control is a specific type of closed loop control, and adjusts the output using proportional, integral, and derivative terms. It is based on control theory, heavy in mathematics (it is actually a differential equation), and is a widely used filter mechanism. For most applications related to FIRST, simplified results of control theory can be used without needing to know advanced mathematical equations.
